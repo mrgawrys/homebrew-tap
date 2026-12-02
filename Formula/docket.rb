@@ -4,16 +4,16 @@
 class Docket < Formula
   desc "Pre-runs Claude Code's /code-review on PRs awaiting your review"
   homepage "https://github.com/mrgawrys/docket"
-  version "0.6.1"
+  version "0.6.2"
 
   on_arm do
     url "https://github.com/mrgawrys/docket/releases/download/v#{version}/docket-darwin-arm64.tar.gz"
-    sha256 "6778fdc06db57b932874acb9b39f70b90b835817a19e8e7555fd2f2f7b3fc4b2"
+    sha256 "ab64fcc012529a80d850f9d24019feb814e07c3026053ec54d1e40f3f4a31a43"
   end
 
   on_intel do
     url "https://github.com/mrgawrys/docket/releases/download/v#{version}/docket-darwin-x64.tar.gz"
-    sha256 "3495b01b72f165c6db673b7edd5377465fb26e77ce1bbd8dbb4c47995ee6bc06"
+    sha256 "847617a177f229c4b88659655de940a15e2e296544a064bf8f68aac9d94890ee"
   end
 
   depends_on :macos
